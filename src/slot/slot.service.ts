@@ -51,7 +51,7 @@ export class SlotService {
     const availableSlots: { start: string; end: string }[] = [];
 
     for (let date = fromDate; date <= toDate; date = date.plus({ days: 1 })) {
-      const dayName = date.toFormat('cccc').toLowerCase(); // contoh: 'monday'
+      const dayName = date.toFormat('cccc').toLowerCase();
       const dayHours = workingHours[dayName];
 
       if (!dayHours || !dayHours.start || !dayHours.end) continue;
